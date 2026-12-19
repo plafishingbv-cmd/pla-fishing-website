@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PLA FISHING | Fishing & Outdoor</title>
+<style>
+:root {
+  --dark:#101914;
+  --green:#294d36;
+  --lime:#b6d36b;
+  --cream:#f1eee5;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:#18221b}
+header{background:var(--dark);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--lime)}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+button{cursor:pointer;border:0;border-radius:5px;padding:11px 16px;font-weight:bold}
+.language{background:var(--lime);color:var(--dark)}
+.hero{min-height:440px;background:linear-gradient(90deg,rgba(8,18,12,.9),rgba(8,18,12,.3)),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;display:flex;align-items:center;padding:60px 8%}
+.hero-content{max-width:650px}
+.hero h1{font-size:clamp(42px,7vw,72px);line-height:1;margin:0 0 20px}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:19px;line-height:1.6}
+.cta{background:var(--lime);color:var(--dark);padding:15px 25px;font-size:16px;margin-top:12px}
+section{padding:55px 7%}
+.section-title{text-align:center;font-size:30px;margin:0 0 12px}
+.intro{text-align:center;color:#59645b;margin-bottom:32px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px}
+.category{background:var(--dark);color:white;text-align:center;padding:28px 12px;border-radius:8px;font-weight:bold}
+.category span{display:block;font-size:30px;margin-bottom:12px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}
+.product{background:white;border-radius:9px;overflow:hidden;box-shadow:0 3px 12px #0001}
+.product img{width:100%;height:175px;object-fit:cover}
+.product-info{padding:17px}
+.product h3{margin:0 0 9px}
+.price{font-weight:bold;font-size:20px;color:var(--green)}
+.add{background:var(--green);color:white;width:100%;margin-top:12px}
+.cart{background:#e2e8dd}
+.cart-content{max-width:700px;margin:auto;background:white;border-radius:9px;padding:22px}
+.cart-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #ddd}
+.cart-total{font-size:21px;font-weight:bold;text-align:right;margin-top:20px}
+.checkout{background:var(--green);color:white;width:100%;margin-top:15px}
+footer{background:var(--dark);color:white;text-align:center;padding:35px 15px}
+footer span{color:var(--lime)}
+.small{font-size:13px;color:#777}
+@media(max-width:600px){header{justify-content:center;text-align:center}.hero{padding:45px 7%}nav{justify-content:center}.hero h1{font-size:45px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">PLA <span>FISHING</span></div>
+  <nav>
+    <a href="#home" data-nl="Home" data-en="Home">Home</a>
+    <a href="#shop" data-nl="Webshop" data-en="Shop">Webshop</a>
+    <a href="#categories" data-nl="Categorieën" data-en="Categories">Categorieën</a>
+    <a href="#cart" data-nl="Winkelmandje" data-en="Cart">Winkelmandje</a>
+    <button class="language" onclick="toggleLanguage()">EN / NL</button>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>LIVE THE <span>FISHING</span> LIFE</h1>
+    <p data-nl="Alles voor jouw volgende visavontuur. Van hengelsportartikelen tot outdoor en avontuur. Ontdek PLA FISHING!" data-en="Everything for your next fishing adventure. From fishing tackle to outdoor equipment and adventure. Discover PLA FISHING!">
+      Alles voor jouw volgende visavontuur. Van hengelsportartikelen tot outdoor en avontuur. Ontdek PLA FISHING!
+    </p>
+    <button class="cta" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})" data-nl="ONTDEK DE WEBSHOP" data-en="EXPLORE THE SHOP">ONTDEK DE WEBSHOP</button>
+  </div>
+</div>
+
+<section id="categories">
+  <h2 class="section-title" data-nl="ONZE CATEGORIEËN" data-en="OUR CATEGORIES">ONZE CATEGORIEËN</h2>
+  <p class="intro" data-nl="Alles wat je nodig hebt voor aan en op het water." data-en="Everything you need on and around the water.">Alles wat je nodig hebt voor aan en op het water.</p>
+  <div class="categories">
+    <div class="category"><span>🎣</span>Fishing rods</div>
+    <div class="category"><span>🧵</span>Lines & hooks</div>
+    <div class="category"><span>🐟</span>Baits & lures</div>
+    <div class="category"><span>🪱</span>Live bait</div>
+    <div class="category"><span>⛺</span>Outdoor</div>
+    <div class="category"><span>🛶</span>Kayaks</div>
+  </div>
+</section>
+
+<section id="shop">
+  <h2 class="section-title" data-nl="ONTDEK ONZE WEBSHOP" data-en="EXPLORE OUR SHOP">ONTDEK ONZE WEBSHOP</h2>
+  <p class="intro" data-nl="Een kleine selectie voorbeeldproducten. Ons assortiment volgt!" data-en="A small selection of sample products. More products coming soon!">Een kleine selectie voorbeeldproducten. Ons assortiment volgt!</p>
+  <div class="products" id="products"></div>
+</section>
+
+<section class="cart" id="cart">
+  <h2 class="section-title" data-nl="JOUW WINKELMANDJE" data-en="YOUR SHOPPING CART">JOUW WINKELMANDJE</h2>
+  <div class="cart-content">
+    <div id="cartItems"></div>
+    <div class="cart-total" id="cartTotal">Totaal: € 0,00</div>
+    <button class="checkout" onclick="checkout()" data-nl="VERDER NAAR AFREKENEN" data-en="PROCEED TO CHECKOUT">VERDER NAAR AFREKENEN</button>
+    <p class="small" data-nl="Dit is een demo-winkelmandje. Online betalingen worden later gekoppeld." data-en="This is a demo shopping cart. Online payments will be connected later.">Dit is een demo-winkelmandje. Online betalingen worden later gekoppeld.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">PLA <span>FISHING</span></div>
+  <p data-nl="Fishing • Outdoor • Adventure" data-en="Fishing • Outdoor • Adventure">Fishing • Outdoor • Adventure</p>
+  <p>© 2026 PLA FISHING</p>
+</footer>
+
+<script>
+let lang = "nl";
+let cart = [];
+
+const products = [
+ {id:1,nl:"Hengelsport accessoires",en:"Fishing accessories",price:12.95,img:"https://images.unsplash.com/photo-1535025639604-9a804c092faa?w=600"},
+ {id:2,nl:"Kunstaas",en:"Fishing lures",price:8.95,img:"https://images.unsplash.com/photo-1511497584788-876760111969?w=600"},
+ {id:3,nl:"Visuitrusting",en:"Fishing equipment",price:19.95,img:"https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=600"},
+ {id:4,nl:"Outdoor uitrusting",en:"Outdoor equipment",price:24.95,img:"https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600"}
+];
+
+const money = n => new Intl.NumberFormat(lang==="nl"?"nl-NL":"en-IE",{style:"currency",currency:"EUR"}).format(n);
+
+function renderProducts(){
+ document.getElementById("products").innerHTML=products.map(p=>`
+ <div class="product">
+ <img src="${p.img}" alt="${p[lang]}">
+ <div class="product-info">
+ <h3>${p[lang]}</h3>
+ <div class="price">${money(p.price)}</div>
+ <button class="add" onclick="addToCart(${p.id})">${lang==="nl"?"IN WINKELMANDJE":"ADD TO CART"}</button>
+ </div></div>`).join("");
+}
+
+function addToCart(id){
+ let item=cart.find(x=>x.id===id);
+ if(item)item.qty++;
+ else cart.push({id,qty:1});
+ renderCart();
+}
+
+function removeFromCart(id){
+ cart=cart.filter(x=>x.id!==id);
+ renderCart();
+}
+
+function renderCart(){
+ let total=0;
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map(item=>{
+ let p=products.find(x=>x.id===item.id);
+ total+=p.price*item.qty;
+ return `<div class="cart-row">
+ <span>${p[lang]} × ${item.qty}</span>
+ <span>${money(p.price*item.qty)} <button onclick="removeFromCart(${p.id})">✕</button></span>
+ </div>`;
+ }).join(""):(lang==="nl"?"Je winkelmandje is nog leeg.":"Your cart is empty.");
+ document.getElementById("cartTotal").textContent=(lang==="nl"?"Totaal: ":"Total: ")+money(total);
+}
+
+function toggleLanguage(){
+ lang=lang==="nl"?"en":"nl";
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-nl]").forEach(el=>{
+ el.textContent=el.getAttribute("data-"+lang);
+ });
+ renderProducts();
+ renderCart();
+}
+
+function checkout(){
+ alert(lang==="nl"?"Afrekenen wordt binnenkort beschikbaar. Bedankt voor je interesse in PLA FISHING!":"Checkout will be available soon. Thank you for your interest in PLA FISHING!");
+}
+
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
